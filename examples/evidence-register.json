@@ -1,0 +1,184 @@
+[
+  {
+    "control_id": "A.5.1",
+    "title": "Information security policy set (v4.2, approved)",
+    "kind": "policy",
+    "owner": "CISO",
+    "location": "intranet/policies/isp-v4.2.pdf",
+    "status": "collected",
+    "last_reviewed": "2026-11-02"
+  },
+  {
+    "control_id": "A.5.2",
+    "title": "RACI for security roles",
+    "kind": "procedure",
+    "owner": "CISO",
+    "location": "intranet/policies/security-raci.xlsx",
+    "status": "collected",
+    "last_reviewed": "2026-10-15"
+  },
+  {
+    "control_id": "A.5.9",
+    "title": "Asset inventory export",
+    "kind": "export",
+    "owner": "IT Ops",
+    "location": "cmdb/export-2025-01.csv",
+    "status": "collected",
+    "last_reviewed": "2025-01-20"
+  },
+  {
+    "control_id": "A.5.15",
+    "title": "Access control policy and role matrix",
+    "kind": "policy",
+    "owner": "IAM Lead",
+    "location": "intranet/policies/access-control.docx",
+    "status": "collected",
+    "last_reviewed": "2026-09-01"
+  },
+  {
+    "control_id": "A.5.17",
+    "title": "MFA rollout plan",
+    "kind": "plan",
+    "owner": "IAM Lead",
+    "location": "projects/mfa-rollout/plan.md",
+    "status": "planned",
+    "last_reviewed": "2026-12-01",
+    "notes": "Pilot at 40% of staff; not a demonstrable control yet."
+  },
+  {
+    "control_id": "A.5.24",
+    "title": "Incident response plan and call tree",
+    "kind": "procedure",
+    "owner": "SOC Manager",
+    "location": "intranet/ir/ir-plan-v3.pdf",
+    "status": "collected",
+    "last_reviewed": "2026-08-12"
+  },
+  {
+    "control_id": "A.5.28",
+    "title": "Evidence collection procedure and chain-of-custody form",
+    "kind": "procedure",
+    "owner": "DFIR Lead",
+    "location": "intranet/ir/evidence-handling.pdf",
+    "status": "collected",
+    "last_reviewed": "2026-07-04"
+  },
+  {
+    "control_id": "A.5.36",
+    "title": "Quarterly compliance dashboard",
+    "kind": "report",
+    "owner": "GRC Analyst",
+    "location": "dashboards/compliance-q3",
+    "status": "partial",
+    "last_reviewed": "2026-09-30",
+    "notes": "Manual collection; two of six domains still missing."
+  },
+  {
+    "control_id": "A.6.3",
+    "title": "Security awareness completion export",
+    "kind": "export",
+    "owner": "HR",
+    "location": "lms/reports/awareness-2026-05.csv",
+    "status": "collected",
+    "last_reviewed": "2026-05-01"
+  },
+  {
+    "control_id": "A.8.2",
+    "title": "Privileged group membership review",
+    "kind": "export",
+    "owner": "IAM Lead",
+    "location": "ad/audit/privileged-review-2026-11.csv",
+    "status": "collected",
+    "last_reviewed": "2026-11-20"
+  },
+  {
+    "control_id": "A.8.7",
+    "title": "EDR coverage report",
+    "kind": "export",
+    "owner": "SOC Manager",
+    "location": "edr/reports/coverage-2026-12-01.csv",
+    "status": "collected",
+    "last_reviewed": "2026-12-01"
+  },
+  {
+    "control_id": "A.8.8",
+    "title": "Vulnerability scan results and remediation SLAs",
+    "kind": "export",
+    "owner": "Vuln Management",
+    "location": "scanner/reports/2026-12-05",
+    "status": "collected",
+    "last_reviewed": "2026-12-05"
+  },
+  {
+    "control_id": "A.8.9",
+    "title": "Configuration baselines",
+    "kind": "plan",
+    "owner": "IT Ops",
+    "location": "projects/cis-baselines/",
+    "status": "planned"
+  },
+  {
+    "control_id": "A.8.13",
+    "title": "Backup restore test evidence",
+    "kind": "test",
+    "owner": "IT Ops",
+    "location": "backups/restore-test-2026-11-11.pdf",
+    "status": "collected",
+    "last_reviewed": "2026-11-11"
+  },
+  {
+    "control_id": "A.8.15",
+    "title": "Central log ingestion coverage",
+    "kind": "screenshot",
+    "owner": "SOC Manager",
+    "location": "siem/coverage-2026-12-10.png",
+    "status": "collected",
+    "last_reviewed": "2026-12-10"
+  },
+  {
+    "control_id": "A.8.16",
+    "title": "Detection rule inventory and alert KPIs",
+    "kind": "report",
+    "owner": "SOC Manager",
+    "location": "siem/reports/detection-inventory-2026-12.xlsx",
+    "status": "collected",
+    "last_reviewed": "2026-12-10"
+  },
+  {
+    "control_id": "A.8.17",
+    "title": "NTP configuration evidence from domain controllers",
+    "kind": "screenshot",
+    "owner": "IT Ops",
+    "location": "evidence/ntp-dc01-2026-12-10.png",
+    "status": "collected",
+    "last_reviewed": "2026-12-10"
+  },
+  {
+    "control_id": "A.8.24",
+    "title": "Cryptography standard",
+    "kind": "policy",
+    "owner": "CISO",
+    "location": "intranet/policies/crypto-standard.pdf",
+    "status": "collected",
+    "notes": "Approved, but nobody recorded the review date."
+  },
+  {
+    "control_id": "A.8.32",
+    "title": "Change management tickets with approvals (sample)",
+    "kind": "ticket",
+    "owner": "Change Manager",
+    "location": "servicedesk/CHG-sample-2026-10",
+    "status": "collected",
+    "last_reviewed": "2026-10-30"
+  },
+  {
+    "control_id": "A.9.2",
+    "title": "User access provisioning procedure (ISO 27001:2013 reference)",
+    "kind": "procedure",
+    "owner": "IAM Lead",
+    "location": "intranet/policies/legacy/access-provisioning.pdf",
+    "status": "collected",
+    "last_reviewed": "2025-06-01",
+    "notes": "Legacy 2013 control id; should be remapped to A.5.18."
+  }
+]

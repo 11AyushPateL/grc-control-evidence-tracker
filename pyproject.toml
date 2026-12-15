@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grc-coverage"
+version = "1.0.0"
+description = "Security control coverage tracker: assesses evidence registers against ISO 27001:2022 Annex A and produces an auditor matrix plus prioritised gap register."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ayush Patel" }]
+keywords = ["grc", "iso-27001", "audit", "compliance", "nist-csf"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+grc-coverage = "grc_tracker.cli:main"
+
+[tool.setuptools]
+packages = ["grc_tracker"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
